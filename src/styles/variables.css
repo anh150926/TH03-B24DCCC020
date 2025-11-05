@@ -1,0 +1,9 @@
+:root {
+  --primary-color: #2563eb; /* Xanh dương */
+  --primary-hover: #1d4ed8;
+  --border-color: #d1d5db;
+  --text-color: #111827;
+  --bg-light: #f9fafb;
+  --radius: 8px;
+  --shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
